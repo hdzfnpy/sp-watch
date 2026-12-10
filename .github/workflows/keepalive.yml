@@ -1,0 +1,25 @@
+name: keepalive
+
+# GitHub 会在公开仓库 60 天无提交活动后自动停用 scheduled workflow。
+# 每月提交一次时间戳，防止 sp-watch 被悄悄停掉。
+on:
+  schedule:
+    - cron: '0 3 1 * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  keepalive:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          mkdir -p .keepalive
+          date -u +"%Y-%m-%dT%H:%M:%SZ" > .keepalive/ping
+          git config user.name "sp-watch-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add .keepalive/ping
+          git commit -m "keepalive $(date -u +%Y-%m)" || echo "nothing to commit"
+          git push
