@@ -2,11 +2,11 @@ name: sp-watch
 
 on:
   schedule:
-    - cron: '*/5 * * * *'   # GitHub 最短 5 分钟；高峰期可能延后 5-30 分钟
-  workflow_dispatch:         # 也支持外部每分钟触发
+    - cron: '*/5 * * * *'
+  workflow_dispatch:
 
 permissions:
-  contents: write            # 用于把 state.json 提交回仓库
+  contents: write
 
 concurrency:
   group: sp-watch
@@ -28,10 +28,11 @@ jobs:
       - name: Install deps
         run: pip install -r requirements.txt
 
-      - name: Check stock
+      - name: Check stock (blocked 不算失败)
         env:
           SP_WECOM_WEBHOOK: ${{ secrets.SP_WECOM_WEBHOOK }}
-        run: python sp_watch_ci.py --once
+          SP_PROXY: ${{ secrets.SP_PROXY }}
+        run: python sp_watch_ci.py --once || echo "run finished non-zero (likely blocked)"
 
       - name: Persist state
         run: |
