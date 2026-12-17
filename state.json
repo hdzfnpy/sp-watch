@@ -1,5 +1,384 @@
 {
- "items": {},
- "fail_streak": 12,
- "last_run": "2026-12-17 07:24:43"
+ "items": {
+  "Esoterica|003-024-0001": {
+   "brand": "Esoterica",
+   "name": "And So To Bed 2oz",
+   "sku": "003-024-0001",
+   "url": "https://www.smokingpipes.com/pipe-tobacco/esoterica/and-so-to-bed-2oz/product_id/1994",
+   "price": "",
+   "in_stock": false,
+   "seen_at": "2026-12-17 11:25:45"
+  },
+  "Esoterica|003-024-0009": {
+   "brand": "Esoterica",
+   "name": "And So To Bed 8oz",
+   "sku": "003-024-0009",
+   "url": "https://www.smokingpipes.com/pipe-tobacco/esoterica/and-so-to-bed-8oz/product_id/2018",
+   "price": "",
+   "in_stock": false,
+   "seen_at": "2026-12-17 11:25:45"
+  },
+  "Esoterica|003-024-0006": {
+   "brand": "Esoterica",
+   "name": "Blackpool 8oz",
+   "sku": "003-024-0006",
+   "url": "https://www.smokingpipes.com/pipe-tobacco/esoterica/blackpool-8oz/product_id/2015",
+   "price": "",
+   "in_stock": false,
+   "seen_at": "2026-12-17 11:25:45"
+  },
+  "Esoterica|003-024-0005": {
+   "brand": "Esoterica",
+   "name": "Brighton 8oz",
+   "sku": "003-024-0005",
+   "url": "https://www.smokingpipes.com/pipe-tobacco/esoterica/brighton-8oz/product_id/2014",
+   "price": "",
+   "in_stock": false,
+   "seen_at": "2026-12-17 11:25:45"
+  },
+  "Esoterica|003-024-0023": {
+   "brand": "Esoterica",
+   "name": "Cardiff 8oz",
+   "sku": "003-024-0023",
+   "url": "https://www.smokingpipes.com/pipe-tobacco/esoterica/cardiff-8oz/product_id/2198",
+   "price": "",
+   "in_stock": false,
+   "seen_at": "2026-12-17 11:25:45"
+  },
+  "Esoterica|003-024-0019": {
+   "brand": "Esoterica",
+   "name": "Dorchester 2oz",
+   "sku": "003-024-0019",
+   "url": "https://www.smokingpipes.com/pipe-tobacco/esoterica/dorchester-2oz/product_id/2194",
+   "price": "",
+   "in_stock": false,
+   "seen_at": "2026-12-17 11:25:45"
+  },
+  "Esoterica|003-024-0015": {
+   "brand": "Esoterica",
+   "name": "Dorchester 8oz",
+   "sku": "003-024-0015",
+   "url": "https://www.smokingpipes.com/pipe-tobacco/esoterica/dorchester-8oz/product_id/2024",
+   "price": "",
+   "in_stock": false,
+   "seen_at": "2026-12-17 11:25:45"
+  },
+  "Esoterica|003-024-0018": {
+   "brand": "Esoterica",
+   "name": "Dunbar 2oz",
+   "sku": "003-024-0018",
+   "url": "https://www.smokingpipes.com/pipe-tobacco/esoterica/dunbar-2oz/product_id/2193",
+   "price": "",
+   "in_stock": false,
+   "seen_at": "2026-12-17 11:25:45"
+  },
+  "Esoterica|003-024-0010": {
+   "brand": "Esoterica",
+   "name": "Dunbar 8oz",
+   "sku": "003-024-0010",
+   "url": "https://www.smokingpipes.com/pipe-tobacco/esoterica/dunbar-8oz/product_id/2019",
+   "price": "",
+   "in_stock": false,
+   "seen_at": "2026-12-17 11:25:45"
+  },
+  "Esoterica|003-024-0024": {
+   "brand": "Esoterica",
+   "name": "Hastings 8oz",
+   "sku": "003-024-0024",
+   "url": "https://www.smokingpipes.com/pipe-tobacco/esoterica/hastings-8oz/product_id/2199",
+   "price": "",
+   "in_stock": false,
+   "seen_at": "2026-12-17 11:25:45"
+  },
+  "Esoterica|003-024-0011": {
+   "brand": "Esoterica",
+   "name": "Kingsbridge 8oz",
+   "sku": "003-024-0011",
+   "url": "https://www.smokingpipes.com/pipe-tobacco/esoterica/kingsbridge-8oz/product_id/2201",
+   "price": "",
+   "in_stock": false,
+   "seen_at": "2026-12-17 11:25:45"
+  },
+  "Esoterica|003-024-0003": {
+   "brand": "Esoterica",
+   "name": "Margate 2oz",
+   "sku": "003-024-0003",
+   "url": "https://www.smokingpipes.com/pipe-tobacco/esoterica/margate-2oz/product_id/1996",
+   "price": "",
+   "in_stock": false,
+   "seen_at": "2026-12-17 11:25:45"
+  },
+  "Esoterica|003-024-0008": {
+   "brand": "Esoterica",
+   "name": "Margate 8oz",
+   "sku": "003-024-0008",
+   "url": "https://www.smokingpipes.com/pipe-tobacco/esoterica/margate-8oz/product_id/2017",
+   "price": "",
+   "in_stock": false,
+   "seen_at": "2026-12-17 11:25:45"
+  },
+  "Esoterica|003-024-0012": {
+   "brand": "Esoterica",
+   "name": "Peacehaven 8oz",
+   "sku": "003-024-0012",
+   "url": "https://www.smokingpipes.com/pipe-tobacco/esoterica/peacehaven-8oz/product_id/2021",
+   "price": "",
+   "in_stock": false,
+   "seen_at": "2026-12-17 11:25:45"
+  },
+  "Esoterica|003-024-0002": {
+   "brand": "Esoterica",
+   "name": "Pembroke 2oz",
+   "sku": "003-024-0002",
+   "url": "https://www.smokingpipes.com/pipe-tobacco/esoterica/pembroke-2oz/product_id/1995",
+   "price": "",
+   "in_stock": false,
+   "seen_at": "2026-12-17 11:25:45"
+  },
+  "Esoterica|003-024-0017": {
+   "brand": "Esoterica",
+   "name": "Pembroke 8oz",
+   "sku": "003-024-0017",
+   "url": "https://www.smokingpipes.com/pipe-tobacco/esoterica/pembroke-8oz/product_id/2026",
+   "price": "",
+   "in_stock": false,
+   "seen_at": "2026-12-17 11:25:45"
+  },
+  "Esoterica|003-024-0020": {
+   "brand": "Esoterica",
+   "name": "Penzance 2oz",
+   "sku": "003-024-0020",
+   "url": "https://www.smokingpipes.com/pipe-tobacco/esoterica/penzance-2oz/product_id/2195",
+   "price": "",
+   "in_stock": false,
+   "seen_at": "2026-12-17 11:25:45"
+  },
+  "Esoterica|003-024-0022": {
+   "brand": "Esoterica",
+   "name": "Penzance 8oz",
+   "sku": "003-024-0022",
+   "url": "https://www.smokingpipes.com/pipe-tobacco/esoterica/penzance-8oz/product_id/2197",
+   "price": "",
+   "in_stock": false,
+   "seen_at": "2026-12-17 11:25:45"
+  },
+  "Esoterica|003-024-0007": {
+   "brand": "Esoterica",
+   "name": "Ramsgate 8oz",
+   "sku": "003-024-0007",
+   "url": "https://www.smokingpipes.com/pipe-tobacco/esoterica/ramsgate-8oz/product_id/2016",
+   "price": "",
+   "in_stock": false,
+   "seen_at": "2026-12-17 11:25:45"
+  },
+  "Esoterica|003-024-0014": {
+   "brand": "Esoterica",
+   "name": "Scarborough 8oz",
+   "sku": "003-024-0014",
+   "url": "https://www.smokingpipes.com/pipe-tobacco/esoterica/scarborough-8oz/product_id/2023",
+   "price": "",
+   "in_stock": false,
+   "seen_at": "2026-12-17 11:25:45"
+  },
+  "Esoterica|003-024-0013": {
+   "brand": "Esoterica",
+   "name": "St. Ives 8oz",
+   "sku": "003-024-0013",
+   "url": "https://www.smokingpipes.com/pipe-tobacco/esoterica/st.-ives-8oz/product_id/2022",
+   "price": "",
+   "in_stock": false,
+   "seen_at": "2026-12-17 11:25:45"
+  },
+  "Esoterica|003-024-0026": {
+   "brand": "Esoterica",
+   "name": "Stonehaven 2oz",
+   "sku": "003-024-0026",
+   "url": "https://www.smokingpipes.com/pipe-tobacco/esoterica/stonehaven-2oz/product_id/215752",
+   "price": "",
+   "in_stock": false,
+   "seen_at": "2026-12-17 11:25:45"
+  },
+  "Esoterica|003-024-0021": {
+   "brand": "Esoterica",
+   "name": "Stonehaven 8oz",
+   "sku": "003-024-0021",
+   "url": "https://www.smokingpipes.com/pipe-tobacco/esoterica/stonehaven-8oz/product_id/2196",
+   "price": "",
+   "in_stock": false,
+   "seen_at": "2026-12-17 11:25:45"
+  },
+  "Esoterica|003-024-0004": {
+   "brand": "Esoterica",
+   "name": "Tilbury 2oz",
+   "sku": "003-024-0004",
+   "url": "https://www.smokingpipes.com/pipe-tobacco/esoterica/tilbury-2oz/product_id/1997",
+   "price": "",
+   "in_stock": false,
+   "seen_at": "2026-12-17 11:25:45"
+  },
+  "Esoterica|003-024-0016": {
+   "brand": "Esoterica",
+   "name": "Tilbury 8oz",
+   "sku": "003-024-0016",
+   "url": "https://www.smokingpipes.com/pipe-tobacco/esoterica/tilbury-8oz/product_id/2025",
+   "price": "",
+   "in_stock": false,
+   "seen_at": "2026-12-17 11:25:45"
+  },
+  "Esoterica|003-024-0025": {
+   "brand": "Esoterica",
+   "name": "Woodbridge 8oz",
+   "sku": "003-024-0025",
+   "url": "https://www.smokingpipes.com/pipe-tobacco/esoterica/woodbridge-8oz/product_id/2200",
+   "price": "",
+   "in_stock": false,
+   "seen_at": "2026-12-17 11:25:45"
+  },
+  "Balkan Sobranie|003-513-0001": {
+   "brand": "Balkan Sobranie",
+   "name": "Balkan Sobranie 50g",
+   "sku": "003-513-0001",
+   "url": "https://www.smokingpipes.com/pipe-tobacco/Balkan-Sobranie/balkan-sobranie-50g/product_id/88795",
+   "price": "",
+   "in_stock": false,
+   "seen_at": "2026-12-17 11:25:45"
+  },
+  "Germain's|003-030-0012": {
+   "brand": "Germain's",
+   "name": "B.K. Flake 50g",
+   "sku": "003-030-0012",
+   "url": "https://www.smokingpipes.com/pipe-tobacco/germain/b.k.-flake-50g/product_id/215753",
+   "price": "",
+   "in_stock": false,
+   "seen_at": "2026-12-17 11:25:45"
+  },
+  "Germain's|003-030-0014": {
+   "brand": "Germain's",
+   "name": "Bridge: Old Brown Flake 50g",
+   "sku": "003-030-0014",
+   "url": "https://www.smokingpipes.com/pipe-tobacco/germain/bridge%3A-old-brown-flake-50g/product_id/215757",
+   "price": "",
+   "in_stock": false,
+   "seen_at": "2026-12-17 11:25:45"
+  },
+  "Germain's|003-030-0009": {
+   "brand": "Germain's",
+   "name": "Brown Flake 50g",
+   "sku": "003-030-0009",
+   "url": "https://www.smokingpipes.com/pipe-tobacco/germain/brown-flake-50g/product_id/2417",
+   "price": "",
+   "in_stock": false,
+   "seen_at": "2026-12-17 11:25:45"
+  },
+  "Germain's|003-030-0013": {
+   "brand": "Germain's",
+   "name": "Century 50g",
+   "sku": "003-030-0013",
+   "url": "https://www.smokingpipes.com/pipe-tobacco/germain/century-50g/product_id/215754",
+   "price": "",
+   "in_stock": false,
+   "seen_at": "2026-12-17 11:25:45"
+  },
+  "Germain's|003-030-0015": {
+   "brand": "Germain's",
+   "name": "Club Mixture 50g",
+   "sku": "003-030-0015",
+   "url": "https://www.smokingpipes.com/pipe-tobacco/germain/club-mixture-50g/product_id/215755",
+   "price": "",
+   "in_stock": false,
+   "seen_at": "2026-12-17 11:25:45"
+  },
+  "Germain's|003-030-0001": {
+   "brand": "Germain's",
+   "name": "Eighteen Twenty 50g",
+   "sku": "003-030-0001",
+   "url": "https://www.smokingpipes.com/pipe-tobacco/germain/eighteen-twenty-50g/product_id/2007",
+   "price": "",
+   "in_stock": false,
+   "seen_at": "2026-12-17 11:25:45"
+  },
+  "Germain's|003-030-0006": {
+   "brand": "Germain's",
+   "name": "King Charles Mixture 50g",
+   "sku": "003-030-0006",
+   "url": "https://www.smokingpipes.com/pipe-tobacco/germain/king-charles-mixture-50g/product_id/2012",
+   "price": "",
+   "in_stock": false,
+   "seen_at": "2026-12-17 11:25:45"
+  },
+  "Germain's|003-030-0010": {
+   "brand": "Germain's",
+   "name": "Medium Flake 50g",
+   "sku": "003-030-0010",
+   "url": "https://www.smokingpipes.com/pipe-tobacco/germain/medium-flake-50g/product_id/2418",
+   "price": "",
+   "in_stock": false,
+   "seen_at": "2026-12-17 11:25:45"
+  },
+  "Germain's|003-030-0008": {
+   "brand": "Germain's",
+   "name": "Plum Cake 50g",
+   "sku": "003-030-0008",
+   "url": "https://www.smokingpipes.com/pipe-tobacco/germain/plum-cake-50g/product_id/2416",
+   "price": "",
+   "in_stock": false,
+   "seen_at": "2026-12-17 11:25:45"
+  },
+  "Germain's|003-030-0005": {
+   "brand": "Germain's",
+   "name": "Royal Jersey: Cavendish and Virginia 50g",
+   "sku": "003-030-0005",
+   "url": "https://www.smokingpipes.com/pipe-tobacco/germain/royal-jersey%3A-cavendish-and-virginia-50g/product_id/2011",
+   "price": "",
+   "in_stock": false,
+   "seen_at": "2026-12-17 11:25:45"
+  },
+  "Germain's|003-030-0016": {
+   "brand": "Germain's",
+   "name": "Royal Jersey: Dark Cavendish 50g",
+   "sku": "003-030-0016",
+   "url": "https://www.smokingpipes.com/pipe-tobacco/germain/royal-jersey%3A-dark-cavendish-50g/product_id/215756",
+   "price": "",
+   "in_stock": false,
+   "seen_at": "2026-12-17 11:25:45"
+  },
+  "Germain's|003-030-0004": {
+   "brand": "Germain's",
+   "name": "Royal Jersey: Original Latakia Mixture 50g",
+   "sku": "003-030-0004",
+   "url": "https://www.smokingpipes.com/pipe-tobacco/germain/royal-jersey%3A-original-latakia-mixture-50g/product_id/2010",
+   "price": "",
+   "in_stock": false,
+   "seen_at": "2026-12-17 11:25:45"
+  },
+  "Germain's|003-030-0011": {
+   "brand": "Germain's",
+   "name": "Royal Jersey: Perique Mixture 50g",
+   "sku": "003-030-0011",
+   "url": "https://www.smokingpipes.com/pipe-tobacco/germain/royal-jersey%3A-perique-mixture-50g/product_id/2419",
+   "price": "",
+   "in_stock": false,
+   "seen_at": "2026-12-17 11:25:45"
+  },
+  "Germain's|003-030-0007": {
+   "brand": "Germain's",
+   "name": "Special Latakia Flake 50g",
+   "sku": "003-030-0007",
+   "url": "https://www.smokingpipes.com/pipe-tobacco/germain/special-latakia-flake-50g/product_id/2013",
+   "price": "",
+   "in_stock": false,
+   "seen_at": "2026-12-17 11:25:45"
+  },
+  "Germain's|003-030-0003": {
+   "brand": "Germain's",
+   "name": "Uncle Tom's 50g",
+   "sku": "003-030-0003",
+   "url": "https://www.smokingpipes.com/pipe-tobacco/germain/uncle-toms-50g/product_id/2009",
+   "price": "",
+   "in_stock": false,
+   "seen_at": "2026-12-17 11:25:45"
+  }
+ },
+ "fail_streak": 0,
+ "last_run": "2026-12-17 11:25:45"
 }
